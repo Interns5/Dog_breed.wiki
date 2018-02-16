@@ -1,3 +1,5 @@
 Welcome to the Dog_breed wiki!
 
 1)Download the kaggle dataset of dog breed.
+
+2)Use tranfer learning
