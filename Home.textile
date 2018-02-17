@@ -4,8 +4,12 @@ Welcome to the Dog_breed wiki!
 
 2)Divide the dataset into training,validation,test sets
 
-3)Using tranfer learning we extracted features of xception and inception_v3 models and concatenated both. Then predicted features were sent to a simple classifier containing 120 neurons in ouput layer.
+3) We trained the data using a model from scratch and the log_loss was around 4.
 
-4)Features were extracted for both original and flipped images which results in two models. Predictions of the two models were averaged and obtained a log_loss of 0.54.
+4) Using transfer learning we trained with xception and inception_v3 models seperately with a simple classifier at the end and obtained a log_loss of 2.4 and 2.05 respectively.
 
-5)To the above models zoomed images were also added and averaged the predictions of three models. Here log_loss was reduced to 0.50. 
+5)Using transfer learning we extracted features of xception and inception_v3 models and concatenated both. Then predicted features were sent to a simple classifier containing 120 neurons in ouput layer.
+
+5)Features were extracted for both original and flipped images which results in two models. Predictions of the two models were averaged and obtained a log_loss of 0.54.
+
+7)To the above models zoomed images were also added and averaged the predictions of three models. Here log_loss was reduced to 0.50. 
