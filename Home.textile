@@ -13,3 +13,6 @@ Welcome to the Dog_breed wiki!
 6)Features were extracted for both original and flipped images which results in two models. Predictions of the two models were averaged and obtained a log_loss of 0.54.
 
 7)To the above models zoomed images were also added and averaged the predictions of three models. Here log_loss was reduced to 0.50. 
+
+
+
